@@ -20,5 +20,10 @@ In order to get started you need the following
 Clone the Repository and provide the following environment variables either via `export` or via `.env`
 
 ```text
-
+METABASE_HOST=https://viz.example.de
+API_HOST=https://api.example.de
+OAUTH_URL=https://auth.example.de
+OAUTH_REALM=th1nk
+OAUTH_CLIENT_ID=th1nk
+OAUTH_ENABLED=true
 ```
