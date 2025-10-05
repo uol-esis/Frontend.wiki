@@ -27,3 +27,8 @@ OAUTH_REALM=th1nk
 OAUTH_CLIENT_ID=th1nk
 OAUTH_ENABLED=true
 ```
+
+With this done, you may simply start the frontend by running `docker compose up`.
+
+> [!NOTE]
+> The Backend is not required to be accessible via the internet. All requests done via the frontend are send to the nginx server of the frontend. API calls are then forwarded to the backend container, while the static html files are served from within the nginx server. This means, only the nginx server inside the container needs access to the backend. Putting the frontend and backend container in the same docker network could be a good measure to increase the security of the whole application.
