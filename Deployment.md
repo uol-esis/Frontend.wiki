@@ -12,8 +12,8 @@ In order to get started you need the following
   - URL:PORT
 - Keycloak up and running (if auth is configured with the backend)
   - OAUTH_URL
-  - OAUTH_REALM
-  - OAUTH_CLIENT_ID
+  - OAUTH_REALM (preferably `th1`)
+  - OAUTH_CLIENT_ID (preferably `th1`)
 
 ## Getting started
 
@@ -23,8 +23,8 @@ Clone the Repository and provide the following environment variables either via 
 METABASE_HOST=https://viz.example.de
 API_HOST=https://api.example.de
 OAUTH_URL=https://auth.example.de
-OAUTH_REALM=th1nk
-OAUTH_CLIENT_ID=th1nk
+OAUTH_REALM=th1
+OAUTH_CLIENT_ID=th1
 OAUTH_ENABLED=true
 ```
 
